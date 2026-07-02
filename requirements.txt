@@ -1,0 +1,8 @@
+# Core Deep Learning library pinned to a stable version compatible with older CPUs and Python 3.9
+tensorflow==2.10.0
+
+# Scientific computing library for data manipulation and array operations
+numpy<2.0.0
+
+# Library to handle HTTP requests for downloading the public Shakespeare dataset
+requests

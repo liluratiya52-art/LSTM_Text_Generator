@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Project Data (raw Shakespeare dataset)
+shakespeare.txt
+
+# Vocabulary config (re-generated on every run)
+vocab_config.json
+
+# Heavy Trained Model Checkpoint Files
+*.h5
+*.keras
+
+# IDE Configurations
+.vscode/
+.idea/
+.project
+.pydevproject
+.settings/
+.DS_Store
